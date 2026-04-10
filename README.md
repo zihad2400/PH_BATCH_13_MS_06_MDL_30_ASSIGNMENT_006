@@ -30,4 +30,4 @@ DigiTools is a platform to explore premium digital tools, featuring detailed des
 3. Start the app: `npm start`
 
 ## Live & Other Links
-- Live Site: https://digitools-code.netlify.app/
+- Live Site: https://digitools-platform-zihad.netlify.app/
